@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(grep:*)",
+      "Bash(rm:*)",
+      "Bash(pip install:*)",
+      "Bash(conda:*)",
+      "Bash(source:*)",
+      "Bash(jupyter nbconvert:*)",
+      "Bash(mv:*)",
+      "Bash(export:*)",
+      "Bash(ls:*)",
+      "Bash(cp:*)",
+      "Bash(chmod:*)",
+      "Bash(./fix_wsl_jupyter.sh:*)",
+      "Bash(find:*)",
+      "WebFetch(domain:developers.google.com)",
+      "WebFetch(domain:xee.readthedocs.io)",
+      "WebFetch(domain:github.com)",
+      "Bash(wget:*)",
+      "Bash(bash:*)",
+      "Bash(/home/ydwang/miniconda3/bin/conda create -n gis_env python=3.9 -y)"
+    ],
+    "deny": []
+  }
+}

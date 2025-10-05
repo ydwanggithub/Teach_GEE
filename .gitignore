@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+gis_env/
+miniconda3/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# GEE credentials
+.config/
+credentials
+
+# Results and outputs
+results/
+outputs/
+*.png
+*.jpg
+*.tif
+*.geojson
+*.nc
+*.csv
+
+# Temporary files
+*.tmp
+*.log
+temp/
+tmp/
+
+# Backup files
+*_backup*
+*_old*
+*_temp*
+*_fixed*
